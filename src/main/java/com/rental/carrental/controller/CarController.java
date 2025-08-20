@@ -12,14 +12,14 @@ import java.util.List;
 @RequestMapping("/api/cars")
 public class CarController {
 
-    private CarService carservice;
+    private final CarService carService;
 
     public CarController(CarService carService) {
-        this.carservice = carService;
+        this.carService = carService;
     }
 
     @GetMapping("/available")
-    public List<Car> getAvaialaleCars(){
-        return carservice.getAvailableCars();
+    public List<Car> getAvailableCars() {
+        return carService.getAvailableCars();
     }
 }
