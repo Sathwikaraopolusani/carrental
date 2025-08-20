@@ -1,9 +1,3 @@
 package com.rental.carrental.model;
 
-public class CarStatus {
-    public enum status{
-        AVAILABLE,
-        RENTED,
-        MAINTENANCE
-    }
-}
+public enum CarStatus { AVAILABLE, RENTED, MAINTENANCE }
